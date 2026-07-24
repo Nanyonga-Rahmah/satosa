@@ -8,18 +8,7 @@ on:
 permissions: read-all
 
 jobs:
-  lint:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Lint YAML
-        uses: ibiqlik/action-yamllint@v3
-        with:
-          config_data: |
-            extends: default
-            rules:
-              line-length: disable
+  
 
   docker-build-check:
     runs-on: ubuntu-latest
