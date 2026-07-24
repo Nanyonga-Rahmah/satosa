@@ -1,0 +1,9 @@
+module: satosa.micro_services.attribute_modifications.FilterAttributeValues
+name: FilterAttributeValues
+config:
+  attribute_filters:
+    "":
+      "":
+        email: "^.+@example\\.com$"
+      "http://localhost:8000/metadata":
+        given_name: "^R.*"
