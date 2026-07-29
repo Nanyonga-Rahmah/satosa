@@ -11,7 +11,7 @@ config:
     organization:
       display_name: Example Identities
       name: Example Identities Org.
-      url: http://localhost:8080
+      url: https://sp-ikqb.onrender.com
     contact_person:
       - contact_type: technical
         email_address: mailto:technical@example.com

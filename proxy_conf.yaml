@@ -1,4 +1,6 @@
-BASE: http://localhost:8080
+# BASE: http://localhost:8080
+
+BASE: https://satosa-latest.onrender.com
 
 COOKIE_STATE_NAME: "SATOSA_STATE"
 CONTEXT_STATE_DELETE: yes
